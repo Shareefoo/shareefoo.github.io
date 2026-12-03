@@ -6,6 +6,19 @@ order: 1
 
 A few of the apps and projects I've built. More coming soon.
 
+## [Staytime](/staytime/)
+
+![Staytime: see where your time goes](/assets/img/projects/staytime.png){: w="1024" h="500" }
+
+A private record of where your time goes. Staytime notices the places you stay at, such as home, work, the café or the gym, and shows your day as a 24-hour dial and a timeline of stops and journeys. It adds weekly and monthly insights, goals and badges, and a home-screen widget, and your history stays on your phone.
+
+- **Platform:** Android
+- **Tech:** Kotlin Multiplatform, Compose Multiplatform, Room, DataStore, Koin, Glance, Google Play services location
+- **Get it:** Coming soon to Google Play
+- **Links:** [App page](/staytime/) · [Privacy policy](/staytime/privacy/)
+
+---
+
 ## [Stopwise](/stopwise/)
 
 ![Stopwise: your day, in the best order](/assets/img/projects/stopwise.png){: w="1024" h="500" }
